@@ -1,0 +1,5 @@
+<?php
+ $alumnos = 'Alumnos.txt'
+ $matriculas = 'Matriculas.txt'
+ $modulos = 'Modulos.txt'
+?>

@@ -1,0 +1,47 @@
+1:DAM:Sistemas informáticos:1:200
+2:DAM:Bases de datos:1:200
+3:DAM:Programación:1:260
+4:DAM:Lenguajes de marcas y sistemas de gestión de información:1:130
+5:DAM:Entornos de desarrollo:1:90
+6:DAM:Acceso a datos:2:140
+7:DAM:Desarrollo de interfaces:2:140
+8:DAM:Programación multimedia y dispositivos móviles:2:100
+9:DAM:Programación de servicios y procesos:2:80
+10:DAM:Sistemas de gestión empresarial:2:100
+11:DAM:Inglés profesional:1:60
+12:DAM:Digitalización aplicada a los sectores productivos:1:30
+13:DAM:Sostenibilidad aplicada al sistema productivo:1:30
+14:DAM:Itinerario personal para la empleabilidad I:1:100
+15:DAM:Itinerario personal para la empleabilidad II:2:60
+16:DAM:Proyecto intermodular de desarrollo de aplicaciones multiplataforma:2:50
+17:DAW:Sistemas informáticos:1:200
+18:DAW:Bases de datos:1:200
+19:DAW:Programación:1:260
+20:DAW:Lenguajes de marcas y sistemas de gestión de información:1:130
+21:DAW:Entornos de desarrollo:1:90
+22:DAW:Desarrollo web en entorno cliente:2:140
+23:DAW:Desarrollo web en entorno servidor:2:180
+24:DAW:Despliegue de aplicaciones web:2:100
+25:DAW:Diseño de interfaces web:2:140
+26:DAW:Inglés profesional:1:60
+27:DAW:Digitalización aplicada a los sectores productivos:1:30
+28:DAW:Sostenibilidad aplicada al sistema productivo:1:30
+29:DAW:Itinerario personal para la empleabilidad I:1:100
+30:DAW:Itinerario personal para la empleabilidad II:2:60
+31:DAW:Proyecto intermodular de desarrollo de aplicaciones web:2:50
+32:ASIR:Lenguajes de marcas y sistemas de gestión de información:1:130
+33:ASIR:Implantación de sistemas operativos:1:260
+34:ASIR:Planificación y administración de redes:1:200
+35:ASIR:Fundamentos de hardware:1:100
+36:ASIR:Gestión de bases de datos:1:200
+37:ASIR:Administración de sistemas operativos:2:140
+38:ASIR:Servicios de red e Internet:2:140
+39:ASIR:Implantación de aplicaciones web:2:100
+40:ASIR:Administración de sistemas gestores de bases de datos:2:100
+41:ASIR:Seguridad y alta disponibilidad:2:100
+42:ASIR:Inglés profesional:1:60
+43:ASIR:Digitalización aplicada a los sectores productivos:1:30
+44:ASIR:Sostenibilidad aplicada al sistema productivo:1:30
+45:ASIR:Itinerario personal para la empleabilidad I:1:100
+46:ASIR:Itinerario personal para la empleabilidad II:2:60
+47:ASIR:Proyecto intermodular de administración de sistemas informáticos en red:2:50
