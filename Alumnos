@@ -1,5 +1,16 @@
 <?php
- $alumnos = 'Alumnos.txt'
+ $alumnos =[];
+
+ if (file_exists("Alumnos.txt")) {
+    $lineas = file("Alumnos.txt", FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES);
+
+    foreach ($lineas as $linea) {
+        $partes = explode(":", trim(~linea));
+    }
+ }
+
+
+
  $matriculas = 'Matriculas.txt'
  $modulos = 'Modulos.txt'
 ?>
